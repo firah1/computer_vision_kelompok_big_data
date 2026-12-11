@@ -1,0 +1,10 @@
+rasio,random_state,split,kelas,jumlah
+70:15:15,42,train,crack,1630
+70:15:15,42,train,manhole,479
+70:15:15,42,train,pothole,622
+70:15:15,42,val,crack,349
+70:15:15,42,val,manhole,103
+70:15:15,42,val,pothole,133
+70:15:15,42,test,crack,350
+70:15:15,42,test,manhole,103
+70:15:15,42,test,pothole,133

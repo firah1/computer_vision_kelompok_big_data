@@ -1,0 +1,4 @@
+kelas,target,sebelum,sesudah,metode,selisih
+crack,622,1630,622,undersampling,-1008
+manhole,622,479,622,augmentasi,143
+pothole,622,622,622,tetap,0
